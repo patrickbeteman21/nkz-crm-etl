@@ -1,0 +1,10 @@
+{"ts":"2026-12-20T10:00:00+03:00","source":"vk1","external_id":"42","type":"lead","payload":{"name":"А"}}
+{"ts":"2026-12-20T10:00:00+03:00","source":"vk1","external_id":"42","type":"lead","payload":{"name":"А"}}
+{"ts":"2026-12-20T10:05:00+03:00","source":"vk2","external_id":"42","type":"lead","payload":{"name":"Б"}}
+{"ts":"2026-12-20T10:10:00+03:00","source":"site","external_id":"F1","type":"form","payload":{"name":"В","visit_id":"V1"}}
+{"ts":"2026-12-20T10:20:00+03:00","source":"site","external_id":"V1","type":"visit","payload":{"form_id":"F1"}}
+{"ts":"2026-12-20T10:30:00+03:00","source":"crm","external_id":"B1","type":"booking","payload":{"lead":"А","nights":2}}
+{"ts":"2026-12-20T10:35:00+03:00","source":"crm","external_id":"P1","type":"payment","payload":{"booking":"B1","kind":"prepay","amount":5000}}
+{"ts":"2026-12-20T10:36:00+03:00","source":"crm","external_id":"P1","type":"payment","payload":{"booking":"B1","kind":"prepay","amount":5000}}
+{"ts":"2026-12-20T10:40:00+03:00","source":"crm","external_id":"P2","type":"payment","payload":{"booking":"B1","kind":"extra","amount":3000}}
+{"ts":"2026-12-20T10:45:00+03:00","source":"crm","external_id":"B2","type":"booking","payload":{"lead":"Б","nights":2,"status":"cancelled"}}
